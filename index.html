@@ -33,7 +33,19 @@
             <h3>Estancia Estudiantil</h3>
             <h1>Tototl</h1>
         </span>
+
+        <button class="navMenu" title="Ver menú" onclick="toggleNavScreen(true)">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" height="40px" width="40px" fill="#e3e3e3"><path d="M20,33.33q-1.01,0-1.73-0.72t-0.72-1.73t0.72-1.73T20,28.44t1.73,0.72t0.72,1.73t-0.72,1.73T20,33.33Zm0-10.89q-1.01,0-1.73-0.72T17.56,20t0.72-1.73T20,17.56t1.73,0.72T22.44,20t-0.72,1.73T20,22.44Zm0-10.89q-1.01,0-1.73-0.72T17.56,9.11t0.72-1.73T20,6.67t1.73,0.72t0.72,1.73t-0.72,1.73T20,11.56Z"/></svg>
+        </button>
     </header>
+
+    <nav id="navScreen">
+        <button class="navClose" title="Cerrar menú" onclick="toggleNavScreen(false)">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" height="40px" width="40px" fill="#e3e3e3"><path d="M10.47,31.47L8.53,29.53L18.06,20L8.53,10.47l1.94-1.94L20,18.06l9.53-9.53l1.94,1.94L21.94,20l9.53,9.53l-1.94,1.94L20,21.94l-9.53,9.53Z"/></svg>
+        </button>
+
+        <a href="index.html">Inicio</a>
+    </nav>
 
     <main id="carousel">
         <!-- Carousel Buttons -->
@@ -274,6 +286,7 @@
     </footer>
 
     <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
     <script src="assets/js/index.js"></script>
 </body>
 </html>
