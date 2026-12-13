@@ -52,7 +52,7 @@ header{
     gap: 0.75rem;
     padding: 1rem;
 
-    z-index: 2;
+    z-index: 3;
 
     svg{
         stroke: white;
@@ -73,6 +73,60 @@ header{
     }
 
     .navMenu:hover{
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    #btnNavScreen{
+        display: block;
+    }
+
+    #btnNavList{
+        display: none;
+    }
+}
+
+#navList{
+    width: 95%;
+    max-width: calc(600px + 2rem);
+    height: 0;
+
+    color: white;
+    border-radius: 0 0 8px 8px;
+    background-color: var(--green);
+    box-shadow: 0 4px 5px 2px rgba(0, 0, 0, 0.3);
+
+    overflow: hidden;
+
+    top: 1rem;
+    position: fixed;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    gap: 0.25rem;
+    padding: 1rem;
+
+    z-index: 2;
+
+    transition-duration: 0.3s;
+
+    a{
+        width: 90%;
+
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-weight: bold;
+        font-size: 1.2rem;
+
+        border-radius: 8px;
+
+        padding: 0.5rem 0;
+    }
+
+    a:hover{
         background-color: rgba(255, 255, 255, 0.2);
     }
 }
@@ -216,6 +270,18 @@ footer{
 @media (min-width: 768px){
     header{
         max-width: calc(800px + 2rem);
+        
+        #btnNavScreen{
+            display: none;
+        }
+    
+        #btnNavList{
+            display: block;
+        }
+    }
+
+    #navList{
+        display: flex;
     }
 
     main{
